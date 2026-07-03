@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./Css/bootstrap.min.css">
+  <link rel="stylesheet" href="./Css/all.min.css">
+  <link rel="stylesheet" href="./Css/utilities.css">
+  <link rel="stylesheet" href="./Css/styles.css">
+  <title>What's for Dinner</title>
+</head>
+
+<body onload="getReceipts()">
+  <!-- Header Section Start -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary shadow">
+    <div class="container">
+      <div class="logo me-2 shadow ms-2"><i class="fa-solid fa-utensils fa-lg" style="color: rgb(255, 255, 255);"></i>
+      </div>
+      <a class="navbar-brand fw-bold fs-4 me-auto" href="#">What's for Dinner
+        <p class="fs-6 fw-normal m-0 text_color">Your daily meal inspiration</p>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse ms-auto" id="navbarSupportedContent">
+        <hr>
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ps-2">
+          <li class="nav-item mb-3">
+            <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-bookmark fa-lg me-2 "
+                style="color: #4a5565;"></i><span class="d-lg-none">Saved Reciptes</span></a>
+          </li>
+          <li class="nav-item mb-3">
+            <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left fa-lg  me-2 "
+                style="color: #4a5565;"></i><span class="d-lg-none">Recent</span></a>
+          </li>
+          <li class="nav-item mb-3">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear fa-lg   me-2 " style="color: #4a5565;"></i><span
+                class="d-lg-none">Settings</span></a>
+          </li>
+          <li class="nav-item">
+            <img src="./images/avatar-2.jpg" alt="" class="me-2"><span class="text_color "><span
+                class="nav_link  d-lg-none">Profile</span></span>
+          </li>
+
+
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+  <!-- Header Section End -->
+  <!-- Main Section Start -->
+  <main class="min-vh-100">
+    <section class="p-3">
+      <div class="container bg-white rounded-5 shadow">
+        <div class="row">
+          <div class="col-12 col-lg-4 p-0 position-relative">
+            <img id="food_image" src="./images/Classic Beef Burger.jpg" alt="food image"
+              class="object-fit-cover w-100 h-100 ">
+            <div class="overlay position-absolute top-0 start-0 w-100 h-100">
+
+              <div class="position-absolute top-0 start-0 p-3">
+                <div
+                  class="badge rounded-pill bg-white px-3 py-2 text-dark shadow-sm d-inline-flex align-items-center gap-2">
+                  <i class="fa-solid fa-star fa-lg" style="color: #ffd43b;"></i>
+                  <span class="fw-bold" id="rating">4.6</span>
+                  <span class="text-secondary" style="font-weight: 400; font-size: 0.85rem;">(<span id="reviews">278
+                    </span> reviews)</span>
+                </div>
+              </div>
+
+
+              <div class="position-absolute bottom-0 start-50 translate-middle-x w-100 p-3">
+                <div class="d-flex justify-content-around bg-white text-white py-4 rounded-4 shadow-lg">
+                  <div class="d-flex flex-column align-items-center gap-2">
+                    <i class="fa-regular fa-clock fa-xl" style="color: #fb6900;"></i>
+                    <div>
+                      <div class="fs-6 text-secondary text-center pt-2">Prep Time
+                      </div>
+                      <div class="fw-semibold text-black text-center "><span id="prepTime">15</span> min</div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column align-items-center gap-2">
+                    <i class="fa-solid fa-fire-burner fa-xl" style="color: #fa2c36;"></i>
+                    <div>
+                      <div class="fs-6 text-secondary text-center pt-2">Cook Time
+                      </div>
+                      <div class="fw-semibold text-black text-center"><span id="cookTime">20</span> min</div>
+                    </div>
+                  </div>
+                  <div class="d-flex flex-column align-items-center gap-2">
+                    <i class="fa-solid fa-users fa-xl" style="color: #2c7fff;"></i>
+                    <div>
+                      <div class="fs-6 text-secondary text-center pt-2">Servings</div>
+                      <div class="fw-semibold text-black text-center"><span id="servings">4</span> people</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-8">
+            <div class="food_content p-4">
+              <div class=" d-flex align-items-center justify-content-between food_content_header">
+                <div class="top mb-5">
+                  <span class="text_color badge rounded-pill text-bg-success px-2 py-2 me-2" id="difficulty">
+                    Easy</span>
+                  <span class="text_color badge rounded-pill text-bg-primary px-2 py-2 mb-3" id="origin">
+                    American</span>
+                  <h3 class="fw-bold" id="name">Classic Spaghetti Carbonara</h3>
+                  <p id="shortDescription">Creamy Italian pasta with crispy pancetta and Parmesan cheese</p>
+                </div>
+
+                <div class="save_share p-3 gap-2 d-flex align-items-center justify-content-center">
+
+                  <span><i class="fa-solid fa-bookmark fa-lg" style="color: #f54a00;"></i></span>
+                  <span>
+                    <i class="fa-solid fa-share-nodes fa-lg " style="color: #f54a00;"></i>
+                  </span>
+
+                </div>
+
+              </div>
+              <div id="warning" class=" gap-2 p-2 rounded-3 the_warning">
+                <i class=" fa-solid fa-triangle-exclamation fa-lg" style="color: #a70202;"></i>
+                <div id="warningText">
+                  <div id="warningTitle" class="fw-bold warning_title"></div>
+                  <div id="warningMessage" class=" small warning_message"></div>
+                </div>
+              </div>
+              <ul class="nav nav-tabs " id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab"
+                    data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients-tab-pane"
+                    aria-selected="true"><i class="fa-solid fa-list-check fa-lg me-2"
+                      style="color: #6a7182;"></i>Ingredients</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="instructions-tab" data-bs-toggle="tab"
+                    data-bs-target="#instructions-tab-pane" type="button" role="tab"
+                    aria-controls="instructions-tab-pane" aria-selected="false"><i
+                      class="fa-solid fa-book-open fa-lg me-2" style="color: #6a7182;"></i>Instructions</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane"
+                    type="button" role="tab" aria-controls="nutrition-tab-pane" aria-selected="false"><i
+                      class="fa-solid fa-chart-pie fa-lg me-2" style="color: #6a7182;"></i>Nutrition</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="chef-tab" data-bs-toggle="tab" data-bs-target="#chef-tab-pane"
+                    type="button" role="tab" aria-controls="chef-tab-pane" aria-selected="false"><i
+                      class="fa-solid fa-lightbulb fa-lg me-2" style="color: #6a7182;"></i>Chef's Tips</button>
+                </li>
+              </ul>
+              <hr class="nav_tabs_hr">
+              <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active bg_orange" id="ingredients-tab-pane" role="tabpanel"
+                  aria-labelledby="ingredients-tab" tabindex="0">
+                  <ul class="ingredients_list list-unstyled p-3 the_scrollbar the_list" id="ingredients_list">
+
+                  </ul>
+                </div>
+                <div class="tab-pane fade" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab"
+                  tabindex="0">
+                  <ul class="instructions_list list-unstyled p-3 the_scrollbar the_list" id="instructions_list">
+
+                  </ul>
+                </div>
+                <div class="tab-pane fade" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab"
+                  tabindex="0">
+                  <div class="row row-cols-1 row-cols-md-2 g-3 the_nutrition">
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-fire me-2"
+                            style="color: #f54a00;"></i>Calories</div>
+                        <div class="fw-bold text-dark"><span id="calories"></span> kcal</div>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-dumbbell me-2"
+                            style="color: #165dfc;"></i>Protein</div>
+                        <div class="fw-bold text-dark"><span id="protein"></span>g</div>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-wheat-awn me-2"
+                            style="color: #d18700;"></i>Carbohydrates</div>
+                        <div class="fw-bold text-dark"><span id="carbohydrates"></span>g</div>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-droplet me-2"
+                            style="color: #e80009;"></i>Fat</div>
+                        <div class="fw-bold text-dark"><span id="fat"></span>g</div>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-seedling me-2"
+                            style="color: #2ea63d;"></i>Fiber</div>
+                        <div class="fw-bold text-dark"><span id="fiber"></span>g</div>
+                      </div>
+                    </div>
+                    <div class="col">
+                      <div class="d-flex justify-content-between align-items-center text-center p-3 bg-light rounded-3">
+                        <div class="text-secondary fs-6 fw-bold"><i class="fa-solid fa-cube me-2"
+                            style="color: #e60c76;"></i>Sodium</div>
+                        <div class="fw-bold text-dark"><span id="sodium"></span>mg</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="chef-tab-pane" role="tabpanel" aria-labelledby="chef-tab" tabindex="0">
+                  <ul class="chef_tips_list list-unstyled p-3 the_scrollbar the_list" id="chef_tips_list">
+
+                  </ul>
+                </div>
+
+              </div>
+              <button class="btn btn-primary mt-3" onclick="getReceipts()">View Recipe</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+  </main>
+  <!-- Main Section End -->
+  <script src="./Js/recipts.js"></script>
+  <script src="./Js/main.js"></script>
+  <script src="./Js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

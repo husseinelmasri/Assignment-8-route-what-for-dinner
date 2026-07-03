@@ -1,0 +1,23 @@
+:root {
+  /* color */
+  --orange-color: #fb6900;
+  --light-orange-color: #ffedd5;
+  --red-color: #fa2c36;
+  --blue-color: #2c7fff;
+  --light-green-color: #dbfce6;
+  --green-color: #218236;
+  --light-blue-color: #dbeafe;
+  --blue-color: #1347e6;
+  --yellow-color: #fdc700;
+  --light-red-color: #fffaec;
+  --pink-color: #e60c76;
+  --light-pink-color: #fce7f3;
+  --grey-color: #5c5d5f;
+
+  /* fonts */
+  --primary-font: 'system-ui', sans-serif;
+}
+
+.text_color {
+  color: var(--grey-color);
+}
